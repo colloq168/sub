@@ -1,2 +1,2 @@
-3.0.50.69:443#SG [ChatGPT] 6.92 Mbps
-152.175.67.17:443#SG [ChatGPT] 5.85 Mbps
+3.0.50.69:443#SG [ChatGPT] 8.68 Mbps
+152.175.67.17:443#SG [ChatGPT] 5.71 Mbps
