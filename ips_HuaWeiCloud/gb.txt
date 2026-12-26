@@ -1,1 +1,2 @@
-34.39.62.53:443#GB [ChatGPT] 2.90 Mbps
+34.39.62.53:443#GB [ChatGPT] 2.20 Mbps
+57.128.176.82:443#GB [ChatGPT] 2.07 Mbps
