@@ -1,1 +1,2 @@
-2.7.113.69:443#FR [ChatGPT] 2.43 Mbps
+2.7.113.69:443#FR [ChatGPT] 2.97 Mbps
+54.37.39.40:443#FR [ChatGPT] 2.15 Mbps
